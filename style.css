@@ -1,0 +1,140 @@
+
+body {
+    font-family: Arial, Helvetica, sans-serif, sans-serif;
+    background-color: #cecee7;  
+    color: #222;
+    margin: 0;          
+    padding: 0;
+}
+main {
+    max-width: 900px;      
+    margin: 20px auto;     
+    padding: 0 16px;       
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+}
+header {
+    text-align: center;
+    padding: 16px 0 8px 0;
+    max-width: 900px;   
+    margin: 0 auto;    
+}
+
+
+header h1 {
+    font-size: 32px;
+    margin: 0;
+}
+
+header h2 {
+    font-size: 18px;
+    font-weight: normal;
+    color: #555;
+    margin: 4px 0 0 0;
+}
+
+nav {
+    margin: 20px 0;   
+}
+nav ul {
+    list-style: none;   
+    padding: 0;
+    margin: 0;
+
+    display: flex;      
+    justify-content: center;  
+    gap: 20px;          
+
+    background-color: #e0e0f7;  
+    padding: 8px 12px;
+    border-radius: 10px;
+}
+nav ul li a {
+    display: block;
+    padding: 0.6em 1em;
+    color: #923cb5;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 6px;
+
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+nav ul li a:hover {
+    background-color: #923cb5;
+    color: white;
+}
+
+    .infobox {
+    float: right;              
+    width: 260px;
+    margin: 0 0 20px 20px;       
+    padding: 12px;
+    background-color: #f8f8ff;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+    .infobox h3 {
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 12px;
+}
+
+    .infobox img {
+    width: 100%;
+    border-radius: 4px;
+    margin-bottom: 12px;
+}
+
+main h2 {
+    margin-top: 24px;
+    margin-bottom: 8px;
+}
+
+
+main p {
+    line-height: 1.6;
+    margin-bottom: 8px;
+}
+
+
+footer {
+    max-width: 900px;
+    margin: 16px auto;
+    padding: 8px 16px;
+    font-size: 12px;
+    color: #444;
+}
+.page-title {
+    font-size: 28px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.subtitle {
+    font-size: 14px;
+    color: #444;
+    margin: 0 0 8px 0;
+}
+.infobox img {
+    width: 100%;
+    border-radius: 4px;
+    margin-bottom: 12px;
+    border: 1px solid #ccc; 
+}
+
+    .flag-top {
+    width: 120px;
+    display: block;
+    margin: 0 auto 8px auto;  
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+
+
+
+

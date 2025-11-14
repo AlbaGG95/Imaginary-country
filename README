@@ -1,0 +1,21 @@
+# Proyecto: Página web estilo Wikipedia — País de Sylenor
+
+Este proyecto consiste en la creación de una página web sobre un país ficticio llamado Sylenor utilizando únicamente HTML y CSS. El objetivo principal era reproducir el estilo visual y la estructura de un artículo de Wikipedia, incluyendo una cabecera con la bandera, un título centrado, un menú de navegación interno, una infobox lateral con información general y varias secciones organizadas dentro del contenido principal. La web se ha diseñado de forma sencilla y limpia, cuidando la maquetación, el espaciado y la coherencia visual.
+
+Durante el desarrollo he trabajado con etiquetas semánticas como header, nav, main, section, aside y footer, lo que me ha ayudado a comprender mejor cómo se estructura correctamente una página web. También he utilizado anclas para enlazar el menú con las diferentes secciones del artículo y he aprendido a gestionar rutas relativas para mostrar imágenes dentro del proyecto.
+
+Una de las partes que más me ha costado ha sido la maquetación de la infobox, ya que quería que flotara a la derecha como en Wikipedia sin romper el texto ni mover el contenido. También me ha resultado un reto conseguir que la bandera superior quedara bien alineada con el título, ya que fue necesario ajustar propiedades como float, display, margin y max-width para que la cabecera quedara completamente centrada. Otro detalle que me dio trabajo fue corregir etiquetas mal cerradas o pequeños errores en el HTML que hacían que la página se viera de forma incorrecta. Aun así, gracias a este proceso he aprendido a identificar errores, depurar mi código y mejorar la estructura.
+
+En general, este proyecto me ha servido para practicar:
+- Estructura semántica en HTML
+- Maquetación básica en CSS y organización del contenido
+- Uso de imágenes con rutas relativas y carpeta /img
+- Creación de un menú funcional con navegación interna
+- Diseño inspirado en referentes reales (Wikipedia)
+- Detección y corrección de errores en el marcado
+- Organización general de un proyecto web sencillo
+
+El trabajo no necesita servidor para visualizarse: simplemente hay que abrir el archivo `index.html` en el navegador y asegurarse de que la carpeta `img` está en la ruta correcta.
+
+**Autora:** Alba Ganduxé Garcia  
+**Todos los derechos reservados.**
